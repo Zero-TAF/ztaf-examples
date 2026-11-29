@@ -1,0 +1,27 @@
+{
+  "zt_registry_version": "0.1.0",
+  "agents": {
+    "ran-anomaly-agent-7": {
+      "subject": "ran-anomaly-agent-7",
+      "card": {
+        "zt_card_version": "0.1.0",
+        "agent_id": "ran-anomaly-agent-7"
+      },
+      "mandate_id": "ZT-MND-ran-anomaly-agent-7",
+      "mandate_hash": "zt-sha256:61b79438c07e4ab4d920d3f3dda2c6d1194b4c720a0c824563b1f4ce808cacd3",
+      "required_grade": "TG-2",
+      "bootstrap": {
+        "root_mandate_id": "ZT-MND-RAN-ROOT",
+        "at": "2026-11-29T00:00:00+00:00"
+      }
+    }
+  },
+  "mandates": {
+    "ZT-MND-ran-anomaly-agent-7": {
+      "mandate_hash": "zt-sha256:61b79438c07e4ab4d920d3f3dda2c6d1194b4c720a0c824563b1f4ce808cacd3",
+      "subject": "ran-anomaly-agent-7",
+      "status": "valid"
+    }
+  },
+  "capabilities": {}
+}

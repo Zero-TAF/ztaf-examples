@@ -1,0 +1,17 @@
+{
+  "zt_baseline_version": "0.1.0",
+  "classes": {
+    "payments-desk-agent-42.payments-api.refund": {
+      "total": 5,
+      "permits": 2,
+      "denies": 1,
+      "escalations": 1,
+      "approvals": 1,
+      "rule_distribution": {
+        "payments-desk-agent-42.payments-api.refund": 3,
+        "payments-desk-agent-42.payments-api.refund/approval": 1,
+        "payments-desk-agent-42.payments-api.refund/bound": 1
+      }
+    }
+  }
+}

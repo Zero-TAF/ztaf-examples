@@ -1,0 +1,10 @@
+{
+  "zt_profile_version": "0.1.0",
+  "agent_profile": {
+    "id": "payments-desk-agent-42",
+    "display_name": "Payments Desk Agent 42",
+    "managed_by": "Agentic Operations",
+    "operating_model": "agentic-operations",
+    "domain": "consumer payments operations"
+  }
+}

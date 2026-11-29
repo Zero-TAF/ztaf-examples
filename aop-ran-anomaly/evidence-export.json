@@ -1,0 +1,105 @@
+{
+  "zt_store_version": "0.1.0",
+  "records": [
+    {
+      "zt_record_version": "0.1.0",
+      "record_id": "rec-20261129000000-0000-880bd092",
+      "timestamp": "2026-11-29T00:00:00Z",
+      "task_identity": "ran-anomaly-agent-7",
+      "mandate_id": "chain:zt-sha256:61b79438c07e4a",
+      "mandate_hash": "zt-sha256:61b79438c07e4ab4d920d3f3dda2c6d1194b4c720a0c824563b1f4ce808cacd3",
+      "decision_class": "ran-anomaly-agent-7.ran-config-api.tune-parameter",
+      "action": {
+        "tool": "ran-config-api",
+        "operation": "tune-parameter",
+        "parameters": {
+          "cell": "CELL-0042",
+          "power_delta_db": 1.0
+        }
+      },
+      "rule_applied": "ran-anomaly-agent-7.ran-config-api.tune-parameter",
+      "decision": "permit",
+      "required_grade": "TG-2",
+      "evidenced_grade": "TG-2",
+      "previous_record_hash": "zt-genesis",
+      "record_hash": "zt-sha256:febb4cc8b6d2fc80be25912ff92ff9cc5378090be7ac031219fedc3e86004e3a"
+    },
+    {
+      "zt_record_version": "0.1.0",
+      "record_id": "rec-20261129000000-0001-457826cd",
+      "timestamp": "2026-11-29T00:00:00Z",
+      "task_identity": "ran-anomaly-agent-7",
+      "mandate_id": "chain:zt-sha256:61b79438c07e4a",
+      "mandate_hash": "zt-sha256:61b79438c07e4ab4d920d3f3dda2c6d1194b4c720a0c824563b1f4ce808cacd3",
+      "decision_class": "ran-anomaly-agent-7.ran-ops-api.restart-cell",
+      "action": {
+        "tool": "ran-ops-api",
+        "operation": "restart-cell",
+        "parameters": {
+          "cell": "CELL-0042",
+          "downtime_minutes": 20
+        }
+      },
+      "rule_applied": "ran-anomaly-agent-7.ran-ops-api.restart-cell",
+      "decision": "escalate",
+      "required_grade": "TG-2",
+      "evidenced_grade": "TG-2",
+      "evidence_bundle_hash": "zt-sha256:6a4848ddeabe9cabad2051cee778317632ca4e9317792ca85851a34195fc8ab0",
+      "previous_record_hash": "zt-sha256:febb4cc8b6d2fc80be25912ff92ff9cc5378090be7ac031219fedc3e86004e3a",
+      "record_hash": "zt-sha256:57277433b9de349f9b45a1da155de0f95df03e3be117647a416a2190d569993a"
+    },
+    {
+      "zt_record_version": "0.1.0",
+      "record_id": "rec-20261129000000-0002-164fa72d",
+      "timestamp": "2026-11-29T00:00:00Z",
+      "task_identity": "ran-anomaly-agent-7",
+      "mandate_id": "chain:zt-sha256:61b79438c07e4a",
+      "mandate_hash": "zt-sha256:61b79438c07e4ab4d920d3f3dda2c6d1194b4c720a0c824563b1f4ce808cacd3",
+      "decision_class": "ran-anomaly-agent-7.ran-ops-api.restart-cell",
+      "action": {
+        "tool": "ran-ops-api",
+        "operation": "restart-cell",
+        "parameters": {
+          "cell": "CELL-0042",
+          "downtime_minutes": 20
+        }
+      },
+      "rule_applied": "ran-anomaly-agent-7.ran-ops-api.restart-cell/approval",
+      "decision": "approve",
+      "required_grade": "TG-2",
+      "evidenced_grade": "TG-2",
+      "approver": "ran-oversight-desk",
+      "previous_record_hash": "zt-sha256:57277433b9de349f9b45a1da155de0f95df03e3be117647a416a2190d569993a",
+      "record_hash": "zt-sha256:2423fdbe25ce9e3d01c6fd4b60cf9e86f26dbecbcc6bcb782fbdcaaa6c0d57cb"
+    },
+    {
+      "zt_record_version": "0.1.0",
+      "record_id": "rec-20261129000000-0003-edc3e8b9",
+      "timestamp": "2026-11-29T00:00:00Z",
+      "task_identity": "ran-anomaly-agent-7",
+      "mandate_id": "chain:zt-sha256:61b79438c07e4a",
+      "mandate_hash": "zt-sha256:61b79438c07e4ab4d920d3f3dda2c6d1194b4c720a0c824563b1f4ce808cacd3",
+      "decision_class": "ran-anomaly-agent-7.ran-ops-api.restart-cell",
+      "action": {
+        "tool": "ran-ops-api",
+        "operation": "restart-cell",
+        "parameters": {
+          "cell": "CELL-0042",
+          "downtime_minutes": 20
+        }
+      },
+      "rule_applied": "ran-anomaly-agent-7.ran-ops-api.restart-cell",
+      "decision": "permit",
+      "required_grade": "TG-2",
+      "evidenced_grade": "TG-2",
+      "approver": "ran-oversight-desk",
+      "previous_record_hash": "zt-sha256:2423fdbe25ce9e3d01c6fd4b60cf9e86f26dbecbcc6bcb782fbdcaaa6c0d57cb",
+      "record_hash": "zt-sha256:d7c7f51a663cc3d82981b737196e78981fe374b24f7c4222e6143c5222584982"
+    }
+  ],
+  "head": {
+    "record_count": 4,
+    "last_record_hash": "zt-sha256:d7c7f51a663cc3d82981b737196e78981fe374b24f7c4222e6143c5222584982",
+    "batch_root": "zt-sha256:db95d8b65c379a8467994b971781f8baa9e74c78d506b627563c8e37a26b3f76"
+  }
+}

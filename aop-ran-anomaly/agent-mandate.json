@@ -1,0 +1,67 @@
+{
+  "zt_mandate_version": "0.1.0",
+  "mandate_id": "ZT-MND-ran-anomaly-agent-7",
+  "mandate_version": 1,
+  "issuer": "ran-fault-desk",
+  "issuer_key_id": "ran-demo-operations-root",
+  "subject": "ran-anomaly-agent-7",
+  "parent": {
+    "mandate_id": "ZT-MND-RAN-ROOT",
+    "mandate_hash": "zt-sha256:ba78a37b66636928c075c7fad65ce4278e719f31140a72f267f5a390ed866983"
+  },
+  "outcomes": [
+    "manage 5G RAN cell anomalies within the fault-management policy"
+  ],
+  "constraints": [
+    {
+      "type": "outcome-scope",
+      "value": [
+        "manage 5G RAN cell anomalies within the fault-management policy"
+      ]
+    },
+    {
+      "type": "resource-scope",
+      "value": [
+        "ran-config-api",
+        "ran-ops-api"
+      ]
+    },
+    {
+      "type": "parameter-bound",
+      "value": {
+        "field": "power_delta_db",
+        "op": "max",
+        "bound": 3.0
+      }
+    },
+    {
+      "type": "parameter-bound",
+      "value": {
+        "field": "downtime_minutes",
+        "op": "max",
+        "bound": 30
+      }
+    },
+    {
+      "type": "budget",
+      "value": {
+        "unit": "actions-per-shift",
+        "amount": 200
+      }
+    }
+  ],
+  "escalation": {
+    "threshold": "max parameter bound of 1.5",
+    "channel": "oversight-desk"
+  },
+  "validity": {
+    "not_before": "2026-06-01T00:00:00Z",
+    "not_after": "2027-06-01T00:00:00Z"
+  },
+  "required_grade": "TG-2",
+  "revocation": {
+    "method": "status-list",
+    "endpoint": "file:status-list.json"
+  },
+  "issuer_signature": "AKYjedKGkrBPQOisCr0LUo3t0yTEgvH99cAEkv3m4APzhHeSrxWpWJNX5biz6WwVAC7bXDkx02R3saYf2ItUDg=="
+}

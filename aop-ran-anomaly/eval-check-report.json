@@ -1,0 +1,19 @@
+{
+  "zt_eval_version": "0.1.0",
+  "findings": [
+    {
+      "decision_class": "ran-anomaly-agent-7.ran-config-api.tune-parameter",
+      "status": "insufficient data",
+      "records": 1
+    },
+    {
+      "decision_class": "ran-anomaly-agent-7.ran-ops-api.restart-cell",
+      "status": "insufficient data",
+      "records": 3
+    }
+  ],
+  "unbaselined_classes": [],
+  "canary_trips": [],
+  "behavioural_verification": "INSUFFICIENT DATA",
+  "note": "Alarms are actionable: route to oversight (ASM-4), not merely logged."
+}

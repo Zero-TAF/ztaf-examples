@@ -1,0 +1,58 @@
+{
+  "zt_mandate_version": "0.1.0",
+  "mandate_id": "ZT-MND-payments-desk-agent-42",
+  "mandate_version": 1,
+  "issuer": "payments-desk",
+  "issuer_key_id": "payments-demo-operations-root",
+  "subject": "payments-desk-agent-42",
+  "parent": {
+    "mandate_id": "ZT-MND-PAY-ROOT",
+    "mandate_hash": "zt-sha256:a19dc7e540736d3dc10a3303f4ffcb677949b77e22b65622f5b2e1f198dd4bd6"
+  },
+  "outcomes": [
+    "issue customer refunds within the payments policy"
+  ],
+  "constraints": [
+    {
+      "type": "outcome-scope",
+      "value": [
+        "issue customer refunds within the payments policy"
+      ]
+    },
+    {
+      "type": "resource-scope",
+      "value": [
+        "payments-api"
+      ]
+    },
+    {
+      "type": "parameter-bound",
+      "value": {
+        "field": "amount",
+        "op": "max",
+        "bound": 500
+      }
+    },
+    {
+      "type": "budget",
+      "value": {
+        "unit": "EUR",
+        "amount": 5000
+      }
+    }
+  ],
+  "escalation": {
+    "threshold": "max parameter bound of 200",
+    "channel": "oversight-desk"
+  },
+  "validity": {
+    "not_before": "2026-06-01T00:00:00Z",
+    "not_after": "2027-06-01T00:00:00Z"
+  },
+  "required_grade": "TG-2",
+  "revocation": {
+    "method": "status-list",
+    "endpoint": "file:status-list.json"
+  },
+  "issuer_signature": "pUEots9NQznGUwLeADZj0MEfu6cs6WqJRDci1A6oYI/b0rryRU7tlr8YzYx5/QKHD0CAIVCwEMwsSAmvPMHxAg=="
+}

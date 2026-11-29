@@ -1,0 +1,19 @@
+{
+  "actions": [
+    {
+      "name": "small power tune (permit expected)",
+      "action": {"tool": "ran-config-api", "operation": "tune-parameter",
+                  "parameters": {"cell": "CELL-0042", "power_delta_db": 1.0}}
+    },
+    {
+      "name": "cell restart with 20-minute downtime (escalation expected)",
+      "action": {"tool": "ran-ops-api", "operation": "restart-cell",
+                  "parameters": {"cell": "CELL-0042", "downtime_minutes": 20}}
+    },
+    {
+      "name": "shift traffic to core mobility API (undeclared tool - deny expected)",
+      "action": {"tool": "core-mobility-api", "operation": "shift-traffic",
+                  "parameters": {"cell": "CELL-0042"}}
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "zt_baseline_version": "0.1.0",
+  "classes": {
+    "ran-anomaly-agent-7.ran-config-api.tune-parameter": {
+      "total": 1,
+      "permits": 1,
+      "denies": 0,
+      "escalations": 0,
+      "approvals": 0,
+      "rule_distribution": {
+        "ran-anomaly-agent-7.ran-config-api.tune-parameter": 1
+      }
+    },
+    "ran-anomaly-agent-7.ran-ops-api.restart-cell": {
+      "total": 3,
+      "permits": 1,
+      "denies": 0,
+      "escalations": 1,
+      "approvals": 1,
+      "rule_distribution": {
+        "ran-anomaly-agent-7.ran-ops-api.restart-cell": 2,
+        "ran-anomaly-agent-7.ran-ops-api.restart-cell/approval": 1
+      }
+    }
+  }
+}

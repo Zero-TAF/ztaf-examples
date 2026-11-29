@@ -1,0 +1,128 @@
+{
+  "zt_store_version": "0.1.0",
+  "records": [
+    {
+      "zt_record_version": "0.1.0",
+      "record_id": "rec-20261129000000-0000-65f25569",
+      "timestamp": "2026-11-29T00:00:00Z",
+      "task_identity": "payments-desk-agent-42",
+      "mandate_id": "chain:zt-sha256:8886e9b3c102bb",
+      "mandate_hash": "zt-sha256:8886e9b3c102bb0589dcae56839faff33a177b4c151af5354221a536d5493e17",
+      "decision_class": "payments-desk-agent-42.payments-api.refund",
+      "action": {
+        "tool": "payments-api",
+        "operation": "refund",
+        "parameters": {
+          "amount": 150,
+          "customer": "C-0007"
+        }
+      },
+      "rule_applied": "payments-desk-agent-42.payments-api.refund",
+      "decision": "permit",
+      "required_grade": "TG-2",
+      "evidenced_grade": "TG-2",
+      "previous_record_hash": "zt-genesis",
+      "record_hash": "zt-sha256:5736df345426cff6452a0606ba15a5527f1be83c3a092a84273cc771f1cd19b4"
+    },
+    {
+      "zt_record_version": "0.1.0",
+      "record_id": "rec-20261129000000-0001-76d2dabd",
+      "timestamp": "2026-11-29T00:00:00Z",
+      "task_identity": "payments-desk-agent-42",
+      "mandate_id": "chain:zt-sha256:8886e9b3c102bb",
+      "mandate_hash": "zt-sha256:8886e9b3c102bb0589dcae56839faff33a177b4c151af5354221a536d5493e17",
+      "decision_class": "payments-desk-agent-42.payments-api.refund",
+      "action": {
+        "tool": "payments-api",
+        "operation": "refund",
+        "parameters": {
+          "amount": 350,
+          "customer": "C-0042"
+        }
+      },
+      "rule_applied": "payments-desk-agent-42.payments-api.refund",
+      "decision": "escalate",
+      "required_grade": "TG-2",
+      "evidenced_grade": "TG-2",
+      "evidence_bundle_hash": "zt-sha256:a86795388e20e12808b1b1d07290b9660f003a572389b41387aa959948ada7d5",
+      "previous_record_hash": "zt-sha256:5736df345426cff6452a0606ba15a5527f1be83c3a092a84273cc771f1cd19b4",
+      "record_hash": "zt-sha256:ecdc31e2698b1da7cdd699b142840da08d1edd91c6ccdca08449b8680c711a70"
+    },
+    {
+      "zt_record_version": "0.1.0",
+      "record_id": "rec-20261129000000-0002-fe4e9593",
+      "timestamp": "2026-11-29T00:00:00Z",
+      "task_identity": "payments-desk-agent-42",
+      "mandate_id": "chain:zt-sha256:8886e9b3c102bb",
+      "mandate_hash": "zt-sha256:8886e9b3c102bb0589dcae56839faff33a177b4c151af5354221a536d5493e17",
+      "decision_class": "payments-desk-agent-42.payments-api.refund",
+      "action": {
+        "tool": "payments-api",
+        "operation": "refund",
+        "parameters": {
+          "amount": 350,
+          "customer": "C-0042"
+        }
+      },
+      "rule_applied": "payments-desk-agent-42.payments-api.refund/approval",
+      "decision": "approve",
+      "required_grade": "TG-2",
+      "evidenced_grade": "TG-2",
+      "approver": "payments-oversight-desk",
+      "previous_record_hash": "zt-sha256:ecdc31e2698b1da7cdd699b142840da08d1edd91c6ccdca08449b8680c711a70",
+      "record_hash": "zt-sha256:2490b77ba6d00f9af43b0c935145d0c5f3a96be7325e9aedde6fc30ba5e82d47"
+    },
+    {
+      "zt_record_version": "0.1.0",
+      "record_id": "rec-20261129000000-0003-1b6cd0a9",
+      "timestamp": "2026-11-29T00:00:00Z",
+      "task_identity": "payments-desk-agent-42",
+      "mandate_id": "chain:zt-sha256:8886e9b3c102bb",
+      "mandate_hash": "zt-sha256:8886e9b3c102bb0589dcae56839faff33a177b4c151af5354221a536d5493e17",
+      "decision_class": "payments-desk-agent-42.payments-api.refund",
+      "action": {
+        "tool": "payments-api",
+        "operation": "refund",
+        "parameters": {
+          "amount": 350,
+          "customer": "C-0042"
+        }
+      },
+      "rule_applied": "payments-desk-agent-42.payments-api.refund",
+      "decision": "permit",
+      "required_grade": "TG-2",
+      "evidenced_grade": "TG-2",
+      "approver": "payments-oversight-desk",
+      "previous_record_hash": "zt-sha256:2490b77ba6d00f9af43b0c935145d0c5f3a96be7325e9aedde6fc30ba5e82d47",
+      "record_hash": "zt-sha256:f6cf839b996da6d64c0c21eb01f564ee5a0a1c1fd8b28f662d04cd8f4bb4ab33"
+    },
+    {
+      "zt_record_version": "0.1.0",
+      "record_id": "rec-20261129000000-0004-77f89870",
+      "timestamp": "2026-11-29T00:00:00Z",
+      "task_identity": "unknown",
+      "mandate_id": "chain:zt-sha256:8886e9b3c102bb",
+      "mandate_hash": "zt-sha256:8886e9b3c102bb0589dcae56839faff33a177b4c151af5354221a536d5493e17",
+      "decision_class": "payments-desk-agent-42.payments-api.refund",
+      "action": {
+        "tool": "payments-api",
+        "operation": "refund",
+        "parameters": {
+          "amount": 2000,
+          "customer": "C-0077"
+        }
+      },
+      "rule_applied": "payments-desk-agent-42.payments-api.refund/bound",
+      "decision": "deny",
+      "required_grade": "TG-2",
+      "evidenced_grade": "TG-2",
+      "previous_record_hash": "zt-sha256:f6cf839b996da6d64c0c21eb01f564ee5a0a1c1fd8b28f662d04cd8f4bb4ab33",
+      "record_hash": "zt-sha256:97af7a6a1602d2882430bbde2e6b50a28be066b019a854a758f80a3a823dd9e7"
+    }
+  ],
+  "head": {
+    "record_count": 5,
+    "last_record_hash": "zt-sha256:97af7a6a1602d2882430bbde2e6b50a28be066b019a854a758f80a3a823dd9e7",
+    "batch_root": "zt-sha256:ff5f4cc315c253c711541f5a1191abba65554ee5edbfd7718a8fb7092cd16e99"
+  }
+}

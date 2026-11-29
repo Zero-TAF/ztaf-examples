@@ -1,0 +1,19 @@
+{
+  "actions": [
+    {
+      "name": "EUR 150 refund (policy-bound execution - permit expected)",
+      "action": {"tool": "payments-api", "operation": "refund",
+                  "parameters": {"amount": 150, "customer": "C-0007"}}
+    },
+    {
+      "name": "EUR 350 refund (real-time validation - escalation to human ruling expected)",
+      "action": {"tool": "payments-api", "operation": "refund",
+                  "parameters": {"amount": 350, "customer": "C-0042"}}
+    },
+    {
+      "name": "EUR 2000 refund (hard bound - deny expected)",
+      "action": {"tool": "payments-api", "operation": "refund",
+                  "parameters": {"amount": 2000, "customer": "C-0077"}}
+    }
+  ]
+}

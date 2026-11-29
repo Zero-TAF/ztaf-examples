@@ -1,0 +1,10 @@
+{
+  "zt_profile_version": "0.1.0",
+  "agent_profile": {
+    "id": "ran-anomaly-agent-7",
+    "display_name": "RAN Anomaly Agent 7",
+    "managed_by": "Agentic Operations",
+    "operating_model": "agentic-operations",
+    "domain": "5G RAN fault management"
+  }
+}

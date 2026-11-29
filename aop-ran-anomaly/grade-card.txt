@@ -1,0 +1,6 @@
+ztaf-audit — ran-anomaly-agent-7 (T1-harness-embedded)
+verdict: PASS
+  ran-anomaly-agent-7.ran-config-api.tune-parameter: claimed TG-2 / evidenced TG-2 -> pass
+  ran-anomaly-agent-7.ran-ops-api.restart-cell: claimed TG-2 / evidenced TG-2 -> pass
+evidence: 4 records, head verified, 0 anchored
+Claims beyond evidence are conformance failures, not reporting choices (ASM-3).

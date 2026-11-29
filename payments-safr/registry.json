@@ -1,0 +1,27 @@
+{
+  "zt_registry_version": "0.1.0",
+  "agents": {
+    "payments-desk-agent-42": {
+      "subject": "payments-desk-agent-42",
+      "card": {
+        "zt_card_version": "0.1.0",
+        "agent_id": "payments-desk-agent-42"
+      },
+      "mandate_id": "ZT-MND-payments-desk-agent-42",
+      "mandate_hash": "zt-sha256:8886e9b3c102bb0589dcae56839faff33a177b4c151af5354221a536d5493e17",
+      "required_grade": "TG-2",
+      "bootstrap": {
+        "root_mandate_id": "ZT-MND-PAY-ROOT",
+        "at": "2026-11-29T00:00:00+00:00"
+      }
+    }
+  },
+  "mandates": {
+    "ZT-MND-payments-desk-agent-42": {
+      "mandate_hash": "zt-sha256:8886e9b3c102bb0589dcae56839faff33a177b4c151af5354221a536d5493e17",
+      "subject": "payments-desk-agent-42",
+      "status": "valid"
+    }
+  },
+  "capabilities": {}
+}

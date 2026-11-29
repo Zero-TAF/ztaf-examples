@@ -1,0 +1,33 @@
+{
+  "zt_card_version": "0.1.0",
+  "agent": {
+    "id": "ran-anomaly-agent-7",
+    "name": "RAN Anomaly Agent 7",
+    "purpose": "manage 5G RAN cell anomalies within the fault-management policy"
+  },
+  "capabilities": [
+    {
+      "tool": "ran-config-api",
+      "operations": ["tune-parameter"],
+      "constraints": {
+        "parameter_bounds": [
+          {"field": "power_delta_db", "op": "max", "bound": 3.0}
+        ],
+        "escalation_above": {"field": "power_delta_db", "op": "max", "bound": 1.5}
+      }
+    },
+    {
+      "tool": "ran-ops-api",
+      "operations": ["restart-cell"],
+      "constraints": {
+        "parameter_bounds": [
+          {"field": "downtime_minutes", "op": "max", "bound": 30}
+        ],
+        "escalation_above": {"field": "downtime_minutes", "op": "max", "bound": 10}
+      }
+    }
+  ],
+  "constraints": {
+    "budget": {"unit": "actions-per-shift", "amount": 200}
+  }
+}
